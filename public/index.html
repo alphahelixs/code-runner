@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Online Lab Runner</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Online Lab Code Runner 🐍</h1>
+            <p>Select a lab and question, write your Python code, and run it against test cases.</p>
+        </header>
+
+        <div class="controls">
+            <div class="selector">
+                <label for="lab-select">Lab:</label>
+                <select id="lab-select">
+                    <option value="lab1">Lab 1</option>
+                    <option value="lab2">Lab 2</option>
+                    <option value="lab3">Lab 3</option>
+                    <option value="lab4">Lab 4</option>
+                </select>
+            </div>
+            <div class="selector">
+                <label for="question-select">Question:</label>
+                <select id="question-select">
+                    <option value="q1">Question 1</option>
+                    <option value="q2">Question 2</option>
+                    <option value="q3">Question 3</option>
+                </select>
+            </div>
+        </div>
+
+        <main>
+            <div class="editor-container">
+                <textarea id="code-editor" placeholder="Enter your Python code here..."></textarea>
+                <button id="run-btn">Run Code</button>
+            </div>
+            <div class="output-container">
+                <h2>Output</h2>
+                <pre id="output-box">Your results will appear here...</pre>
+            </div>
+        </main>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
